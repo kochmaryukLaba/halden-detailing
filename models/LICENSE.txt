@@ -1,14 +1,36 @@
-sedan.glb, sedan.webp, sedan-before.webp, sedan-front.webp, sedan-gloss.webp, sedan-cabin.webp
-crossover.glb, crossover.webp, crossover-front.webp, crossover-gloss.webp, crossover-cabin.webp
-suv.glb, suv.webp, suv-front.webp, suv-gloss.webp, suv-cabin.webp
+sedan.glb, sedan-lite.glb, sedan.webp, sedan-before.webp, sedan-front.webp, sedan-gloss.webp, sedan-cabin.webp
 ../preview.jpg
 
-Based on the DrivAer generic car body by the Chair of Aerodynamics and Fluid Mechanics, Technical University of Munich
-https://www.epc.ed.tum.de/en/aer/research-groups/automotive/drivaer/
-and on geometry from the DrivAerML dataset by N. Ashton et al., arXiv:2408.11969
-https://huggingface.co/datasets/neashton/drivaerml
+Based on "Gourami - Luxury Saloon" by Fishboe (https://sketchfab.com/ministephen)
+https://sketchfab.com/3d-models/gourami-luxury-saloon-bf29aca039c447ab913608e3f6818875
+Interior from "MMC Generic Small SUV Car" by MMC Works, see below.
 
-Changes: body split into service zones, panel gaps, new wheels, tail lights and cabin, baked shading, mesh optimization.
-The crossover and the SUV are the same body reshaped by us: taller cabin and ride height, shorter hood, upright tailgate, longer roof, larger wheels, roof rails and arch cladding.
+Changes: badges, lettering, number plates and the showroom removed; new grille, headlight graphics, tail light line, wheels, tires and name plate; see-through glass and a resized interior.
 
-Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+----
+
+crossover.glb, crossover-lite.glb, crossover.webp, crossover-front.webp, crossover-gloss.webp, crossover-cabin.webp
+
+Based on "MMC Generic Small SUV Car" by MMC Works (https://sketchfab.com/mmcworks)
+https://sketchfab.com/3d-models/mmc-generic-small-suv-car-5db696c6ed5d4bdc87905c1040fa072a
+
+Changes: new grille, headlight graphics, tail lights, wheels, name plate, door handles and tires, body-colored roof, smaller overall size.
+
+
+----
+
+suv.glb, suv-lite.glb, suv.webp, suv-front.webp, suv-gloss.webp, suv-cabin.webp
+
+Based on "A Land Explorer (Free)" by Danila Davydov (https://sketchfab.com/daniladavydov)
+https://sketchfab.com/3d-models/a-land-explorer-free-343551d39d87444997962ed73a924917
+Interior from "MMC Generic Small SUV Car" by MMC Works, see above.
+
+Changes: cargo, roof rack, snorkel, winch, spare wheel, off-road bumpers, number plates and lettering removed; wider and lower body; new front end, headlights, bumpers, tail lights, wheels, tires and name plate; a resized interior.
+
+
+----
+
+Changes to every model: body split into service zones, recalculated normals, baked shading, own materials instead of textures, mesh optimization, a light copy for phones. The images are renders of the modified models.
+
+Every source is licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
