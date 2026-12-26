@@ -4,6 +4,8 @@
 
 A demo project: a website for a fictional car detailing studio, with online booking on a 3D car and an order board for the studio. The studio, its customers, and all orders are made up, and no real bookings are taken.
 
+Each visitor gets a separate demo in a cloud database for one day, so please don't enter real details. If the cloud is unavailable, the site keeps working with data in the browser. The Demo menu shows which one is in use.
+
 This repository holds only the built site. The site's own code is not offered under an open license.
 
 ## Third-party licenses
