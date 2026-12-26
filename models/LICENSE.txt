@@ -1,0 +1,14 @@
+sedan.glb, sedan.webp, sedan-before.webp, sedan-front.webp, sedan-gloss.webp, sedan-cabin.webp
+crossover.glb, crossover.webp, crossover-front.webp, crossover-gloss.webp, crossover-cabin.webp
+suv.glb, suv.webp, suv-front.webp, suv-gloss.webp, suv-cabin.webp
+../preview.jpg
+
+Based on the DrivAer generic car body by the Chair of Aerodynamics and Fluid Mechanics, Technical University of Munich
+https://www.epc.ed.tum.de/en/aer/research-groups/automotive/drivaer/
+and on geometry from the DrivAerML dataset by N. Ashton et al., arXiv:2408.11969
+https://huggingface.co/datasets/neashton/drivaerml
+
+Changes: body split into service zones, panel gaps, new wheels, tail lights and cabin, baked shading, mesh optimization.
+The crossover and the SUV are the same body reshaped by us: taller cabin and ride height, shorter hood, upright tailgate, longer roof, larger wheels, roof rails and arch cladding.
+
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
